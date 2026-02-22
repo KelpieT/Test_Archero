@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="UniRx.csproj" />
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="NavMeshComponentsEditor.csproj" />
+  <Project Path="NavMeshComponents.csproj" />
+</Solution>
